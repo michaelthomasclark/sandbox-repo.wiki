@@ -1,7 +1,6 @@
 # Welcome to the sandbox-repo wiki!
 ## Launched on 1/2/24
 
-**Michael's Introduction**
 **What are Github Wikis all about?**
 
 As GitHub puts it:
