@@ -1,5 +1,7 @@
 # Welcome to the sandbox-repo wiki!
 ## Launched on 1/2/24
+
+**Michael's Introduction**
 **What are Github Wikis all about?**
 
 As GitHub puts it:
@@ -9,6 +11,12 @@ Think of a wiki as a "long-format document" – that is: something longer than a
 
 For more on what you can do in GitHub with a Wiki, see the following:
 [About Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+
+**ANd now Steve has pulled this file/wiki down to his local machine and can edit it - or he can edit it directly on line**
+
+
+
+
 
 **How much does it cost to establish a Wiki in a Repository?**
 Here there are several consideration that factor into the answer:
