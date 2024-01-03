@@ -12,15 +12,10 @@ Think of a wiki as a "long-format document" – that is: something longer than a
 For more on what you can do in GitHub with a Wiki, see the following:
 [About Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
-**ANd now Steve has pulled this file/wiki down to his local machine and can edit it - or he can edit it directly on line**
-
-
-
-
 
 **How much does it cost to establish a Wiki in a Repository?**
 Here there are several consideration that factor into the answer:
-1) Is the GitHub account being used a "public" account or "private"?
+1) Is the GitHub Repo being used a "public" account or "private"?
 2) If "public," then there is **no** cost for establishing a Wiki.
 3) If "private," then once cannot create a wiki in native private mode. To do so, one has to upgrade their account to include the "Teams" capability. Currently, "Teams" is billed out at $4 per user per month. You can continue to operate your Wiki in "private" mode; it will therefore be inaccessible to anyone on the Internet not named in the "Team" construct for the Repo in question.
 4) Here is GitHub's statement on the preceding: 
